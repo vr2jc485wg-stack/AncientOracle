@@ -1,0 +1,18 @@
+name: Publish AncientOracle 0.2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-ancient-oracle-02.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'vr2jc485wg-stack/AncientOracle'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Publish numeric version 0.2 at the tested commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create 0.2 --repo vr2jc485wg-stack/AncientOracle --target dab773824542ba7d9afbcfbb28b748d5fe6d364d --title '古修傳聞 · 神算續報 0.2' --notes '移動版測試模組。古修自然抽選權重調至 20，大衍神算成功時另有 50% 機會觸發古修傳聞，每輪補發四次。請先停用舊版，用存檔副本測試。' --latest
