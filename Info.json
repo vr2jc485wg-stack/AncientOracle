@@ -1,0 +1,8 @@
+{
+  "Name": "AncientOracle",
+  "DisplayName": "古修傳聞 · 神算續報 0.2",
+  "Desc": "古修自然權重 4 → 20。大衍神算成功後保留普通秘聞，古修已出世時另有 50% 機會啟動一輪。每輪一條加四條續報。請停用舊版，用存檔副本測試。",
+  "Author": "Independent mod",
+  "UIPackage": "",
+  "Dependencies": null
+}

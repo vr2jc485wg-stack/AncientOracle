@@ -1,0 +1,3 @@
+ID	Kind	Name	WorldFlag	Weight	UnLockLevel	PopTip	Desc	ClassName	sParam1	fParam1	sParam2	fParam2	sParam3	fParam3	sParam4	fParam4	FromFightMap	MsgShowType	RuntimeFlag	FromDLC
+ID	Kind	Name	WorldFlag	Weight	UnLockLevel	PopTip	Desc	ClassName	sParam1											
+97	Lv4	上古修行者	DaNeng_Begin	20	4	0		EventSecret	56											
